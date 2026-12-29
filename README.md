@@ -1,4 +1,4 @@
-# Olá, eu sou o bantunes-git
+# Olá, eu sou o Bernardo
 
 Estou aprendendo a programar e a usar IA para construir produtos úteis, sem cair no visual genérico que a IA costuma gerar. Este perfil reúne os projetos em que estou trabalhando.
 
